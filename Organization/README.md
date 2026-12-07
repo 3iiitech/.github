@@ -1,6 +1,6 @@
-# 🏢 3iiitech (Innovative-Intellect-Insight Corp)
+# 🏢 3iiitech_Organization (Innovative-Intellect-Insight Company)
 
-> **Modular Business Platform for Seamless Integration**
+> **Modular Core Business Platform for Seamless Integration**
 > แพลตฟอร์มแกนกลางธุรกิจแบบแยกโมดูล (Modular) สำหรับเชื่อมต่อแอปพลิเคชันของบริษัท ผู้ให้บริการภายนอก และระบบหลังบ้าน เข้าด้วยกันผ่าน API และ Integration ที่ขยายต่อได้
 
 ## 🎯 ภาพรวมองค์กร (Organization Overview)
@@ -63,6 +63,6 @@ Organization นี้ถูกจัดโครงสร้างให้ร�
 ---
 
 ## 📬 ติดต่อและขอความช่วยเหลือ (Contact & Support)
-*   **Internal Support:** ติดต่อทีม Platform Engineering ผ่านช่องทางภายใน (เช่น Slack, Teams)
+*   **Internal Support:** ติดต่อทีม Platform Engineering ผ่านช่องทางภายใน (เช่น Nexa, Slack, Teams)
 *   **Business Inquiries:** mbsmax.ceo@gmail.com, 3iii@inbox.eu, iiicorp@hey.com, golff.mgr@gmail.com , iiitech@outlook.co.th, memmoryskyy@gmail.com
-*   **Location:** Thailand 🇹🇭
+*   **Location:** Bangkok ,Thailand 🇹🇭
