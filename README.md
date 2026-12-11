@@ -1,2 +1,2 @@
 # .github
-Organization Profile8
+3iiitech/Organization
