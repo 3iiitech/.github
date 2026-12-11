@@ -64,5 +64,5 @@ Organization นี้ถูกจัดโครงสร้างให้ร�
 
 ## 📬 ติดต่อและขอความช่วยเหลือ (Contact & Support)
 *   **Internal Support:** ติดต่อทีม Platform Engineering ผ่านช่องทางภายใน (เช่น Nexa, Slack, Teams)
-*   **Business Inquiries:** mbsmax.ceo@gmail.com, 3iii@inbox.eu, iiicorp@hey.com, golff.mgr@gmail.com , iiitech@outlook.co.th, memmoryskyy@gmail.com
+*   **Business Inquiries:** mbsmax.ceo@gmail.com, 3iii@inbox.eu, iiitech@hey.com, golff.mgr@gmail.com , iiitech@outlook.co.th, memmoryskyy@gmail.com
 *   **Location:** Bangkok ,Thailand 🇹🇭
