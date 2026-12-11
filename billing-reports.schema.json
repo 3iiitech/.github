@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/3iiitech/.github/main/billing-reports.schema.json",
+  "title": "GitHub billing usage report record",
+  "description": "Normalized record shape for GitHub summarized, detailed, and AI usage reports.",
+  "oneOf": [
+    { "$ref": "#/$defs/summarizedUsageRecord" },
+    { "$ref": "#/$defs/detailedUsageRecord" },
+    { "$ref": "#/$defs/aiUsageRecord" }
+  ],
+  "$defs": {
+    "commonFields": {
+      "type": "object",
+      "required": [
+        "date",
+        "product",
+        "sku",
+        "quantity",
+        "unit_type",
+        "applied_cost_per_quantity",
+        "gross_amount",
+        "discount_amount",
+        "net_amount"
+      ],
+      "properties": {
+        "date": {
+          "type": "string",
+          "format": "date",
+          "description": "UTC usage date."
+        },
+        "product": { "type": "string" },
+        "sku": { "type": "string" },
+        "quantity": { "type": "number", "minimum": 0 },
+        "unit_type": { "type": "string" },
+        "applied_cost_per_quantity": { "type": "number", "minimum": 0 },
+        "gross_amount": { "type": "number", "minimum": 0 },
+        "discount_amount": { "type": "number", "minimum": 0 },
+        "net_amount": { "type": "number", "minimum": 0 },
+        "repository": { "type": ["string", "null"] },
+        "cost_center_name": { "type": ["string", "null"] }
+      }
+    },
+    "summarizedUsageRecord": {
+      "allOf": [
+        { "$ref": "#/$defs/commonFields" },
+        {
+          "type": "object",
+          "required": ["report_type"],
+          "properties": {
+            "report_type": { "const": "summarized_usage" },
+            "organization": { "type": ["string", "null"] },
+            "username": false,
+            "user_id": false,
+            "workflow_path": false,
+            "app_client_id": false,
+            "model": false,
+            "input": false,
+            "output": false,
+            "cache_read": false,
+            "cache_write": false
+          }
+        }
+      ]
+    },
+    "detailedUsageRecord": {
+      "allOf": [
+        { "$ref": "#/$defs/commonFields" },
+        {
+          "type": "object",
+          "required": [
+            "report_type",
+            "organization",
+            "username",
+            "user_id",
+            "workflow_path"
+          ],
+          "properties": {
+            "report_type": { "const": "detailed_usage" },
+            "organization": { "type": ["string", "null"] },
+            "username": { "type": ["string", "null"] },
+            "user_id": { "type": ["integer", "null"] },
+            "workflow_path": { "type": ["string", "null"] },
+            "app_client_id": false,
+            "model": false,
+            "input": false,
+            "output": false,
+            "cache_read": false,
+            "cache_write": false
+          }
+        }
+      ]
+    },
+    "aiUsageRecord": {
+      "allOf": [
+        { "$ref": "#/$defs/commonFields" },
+        {
+          "type": "object",
+          "required": [
+            "report_type",
+            "organization",
+            "app_client_id",
+            "model",
+            "username",
+            "user_id",
+            "input",
+            "output",
+            "cache_read",
+            "cache_write"
+          ],
+          "properties": {
+            "report_type": { "const": "ai_usage" },
+            "organization": { "type": ["string", "null"] },
+            "app_client_id": { "type": ["string", "null"] },
+            "model": { "type": "string" },
+            "username": { "type": ["string", "null"] },
+            "user_id": { "type": ["integer", "null"] },
+            "input": { "type": "integer", "minimum": 0 },
+            "output": { "type": "integer", "minimum": 0 },
+            "cache_read": { "type": "integer", "minimum": 0 },
+            "cache_write": { "type": "integer", "minimum": 0 },
+            "workflow_path": false
+          }
+        }
+      ]
+    }
+  }
+}
